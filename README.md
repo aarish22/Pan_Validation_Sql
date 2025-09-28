@@ -1,6 +1,6 @@
-# 🪪 PAN Card Data Validation using PostgreSQL
+# PAN Card Data Validation using PostgreSQL
 
-## 📊 Project Overview
+## Project Overview
 
 This project focuses on **data cleaning, validation, and quality checks** for PAN (Permanent Account Number) records using **PostgreSQL**. It demonstrates how to handle real-world data quality issues such as **null values, duplicates, formatting errors, invalid patterns, and logical inconsistencies**.
 
